@@ -1,0 +1,54 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+
+.card {
+  padding: 2em;
+}
+
+.container{
+  text-align: center;
+  margin-top: 70px;
+}
+
+.uploadButton {
+  background-color: #1498f0;
+  color: white;
+  padding: 12px 24px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.uploadButton:hover {
+  background-color: #0c588b;
+}
+
+.fileName {
+  margin-top: 15px;
+  color: #f50606;
+}
+
+.previewImage{
+  margin-top: 20px;
+  max-width: 400px;
+  border-radius: 8px;
+}
+
+button:disabled {
+  margin-top: 20px;
+  opacity: 0.5;
+  color: #f50606;
+}
+
+
+  .Analyze:enabled{
+  background-color: #0af1de;
+
+}
